@@ -1,13 +1,43 @@
 [
   {
-    "id": "dev-1797682111364",
-    "model": "iPhone 17 Pro",
+    "id": "dev-1797702036573",
+    "model": "iPhone 14 Pro Max",
     "storage": "256GB",
-    "battery": 90,
-    "region": "LL/A",
+    "battery": 87,
+    "region": "ZP/A",
+    "price": "2,350,000 MMK",
+    "status": "Available",
+    "image": "assets/14pm.png"
+  },
+  {
+    "id": "dev-1797701986485",
+    "model": "iPhone 11 Pro Max",
+    "storage": "64GB",
+    "battery": 92,
+    "region": "ZP/A",
+    "price": "1,000,000 MMK",
+    "status": "Available",
+    "image": "assets/11pm.png"
+  },
+  {
+    "id": "dev-1797689165655",
+    "model": "iPhone 17 Pro",
+    "storage": "64GB",
+    "battery": 92,
+    "region": "ZP/A",
     "price": "4,500,000 MMK",
     "status": "Available",
     "image": "assets/17pro.png"
+  },
+  {
+    "id": "dev-1797688912245",
+    "model": "iPhone 14 Pro Max",
+    "storage": "256GB",
+    "battery": 95,
+    "region": "ZP/A",
+    "price": "2,900,000 MMK",
+    "status": "Available",
+    "image": "assets/14pm.png"
   },
   {
     "id": "dev-1797681408047",
