@@ -1,0 +1,42 @@
+[
+  {
+    "id": "dev-1797682111364",
+    "model": "iPhone 17 Pro",
+    "storage": "256GB",
+    "battery": 90,
+    "region": "LL/A",
+    "price": "4,500,000 MMK",
+    "status": "Available",
+    "image": ""
+  },
+  {
+    "id": "dev-1797681408047",
+    "model": "iPhone X",
+    "storage": "64GB",
+    "battery": 82,
+    "region": "CH/A",
+    "price": "450,000 MMK",
+    "status": "Available",
+    "image": ""
+  },
+  {
+    "id": "dev-1",
+    "model": "iPhone 13 mini",
+    "storage": "128GB",
+    "battery": 88,
+    "region": "ZP/A",
+    "price": "980,000 MMK",
+    "status": "Available",
+    "image": ""
+  },
+  {
+    "id": "dev-2",
+    "model": "iPhone 15 Pro Max",
+    "storage": "256GB",
+    "battery": 85,
+    "region": "CH/A",
+    "price": "3,450,000 MMK",
+    "status": "Available",
+    "image": ""
+  }
+]

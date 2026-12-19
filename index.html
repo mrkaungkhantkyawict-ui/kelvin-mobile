@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Kelvin Mobile — iPhone Second Hand</title>
+<style>
+:root {
+--bg: #f4f7fb;
+--card: #ffffff;
+--primary: #1d4ed8;
+--text: #0f172a;
+--muted: #475569;
+--border: #dbe3ef;
+--ok: #0f766e;
+}
+* { box-sizing: border-box; }
+body {
+margin: 0;
+font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+background: var(--bg);
+color: var(--text);
+}
+header {
+background: #ffffff;
+border-bottom: 1px solid var(--border);
+position: sticky;
+top: 0;
+z-index: 20;
+}
+.nav-wrap {
+max-width: 1140px;
+margin: 0 auto;
+padding: 12px 20px;
+display: flex;
+flex-wrap: wrap;
+align-items: center;
+justify-content: space-between;
+gap: 12px;
+}
+.brand-row { display: flex; align-items: center; gap: 12px; }
+.brand-logo {
+width: 46px;
+height: 46px;
+object-fit: cover;
+border-radius: 10px;
+border: 1px solid var(--border);
+background: #fff;
+padding: 2px;
+}
+.brand-title { font-size: 20px; font-weight: 800; color: var(--primary); }
+.brand-sub { font-size: 13px; color: var(--muted); }
+.btn-link {
+display: inline-flex;
+align-items: center;
+text-decoration: none;
+padding: 10px 14px;
+border-radius: 10px;
+border: 1px solid var(--primary);
+color: #fff;
+font-weight: 700;
+font-size: 14px;
+background: var(--primary);
+}
+main { max-width: 1140px; margin: 22px auto; padding: 0 20px 52px; }
+
+.banner-card {
+background: transparent;
+border-radius: 18px;
+overflow: hidden;
+border: 1px solid var(--border);
+margin-bottom: 16px;
+box-shadow: 0 10px 26px rgba(15, 23, 42, 0.08);
+}
+.banner-card img {
+display: block;
+width: 100%;
+height: auto;
+object-fit: cover;
+}
+.hero-info {
+background: linear-gradient(135deg, #0f172a, #1d4ed8);
+color: #ffffff;
+border-radius: 18px;
+padding: 24px;
+display: grid;
+grid-template-columns: 1.4fr 1fr;
+gap: 18px;
+align-items: center;
+}
+.hero-info h1 { margin: 0 0 6px; font-size: 26px; }
+.hero-info p { margin: 0; color: #dbeafe; line-height: 1.6; }
+.hero-box {
+background: rgba(15, 23, 42, 0.45);
+border: 1px solid rgba(255,255,255,0.22);
+border-radius: 14px;
+padding: 14px 16px;
+font-size: 14px;
+line-height: 1.75;
+}
+
+.toolbar {
+margin-top: 20px;
+display: flex;
+flex-direction: column;
+gap: 10px;
+}
+.toolbar-top {
+display: flex;
+flex-wrap: wrap;
+gap: 10px;
+justify-content: space-between;
+align-items: center;
+}
+.filters, .quick-models { display: flex; flex-wrap: wrap; gap: 8px; }
+button, input[type="search"] {
+border: 1px solid var(--border);
+background: #fff;
+color: var(--text);
+padding: 9px 13px;
+border-radius: 10px;
+font-size: 14px;
+font-weight: 600;
+}
+button { cursor: pointer; }
+button.active {
+background: var(--primary);
+color: #fff;
+border-color: var(--primary);
+}
+
+.grid {
+margin-top: 18px;
+display: grid;
+grid-template-columns: repeat(auto-fill, minmax(265px, 1fr));
+gap: 16px;
+}
+.card {
+background: var(--card);
+border: 1px solid var(--border);
+border-radius: 16px;
+overflow: hidden;
+display: flex;
+flex-direction: column;
+}
+.phone-thumb {
+width: 100%;
+height: 190px;
+object-fit: cover;
+background: #eef2ff;
+border-bottom: 1px solid var(--border);
+}
+.card-body {
+padding: 16px;
+display: flex;
+flex-direction: column;
+gap: 8px;
+flex: 1;
+}
+.badge {
+align-self: flex-start;
+padding: 4px 10px;
+border-radius: 999px;
+font-size: 12px;
+font-weight: 700;
+background: #e0f2fe;
+color: #0369a1;
+}
+.badge.sold { background: #fee2e2; color: #991b1b; }
+.card h3 { margin: 0; font-size: 18px; }
+.meta { font-size: 14px; color: var(--muted); line-height: 1.6; }
+.price { margin-top: auto; font-size: 18px; font-weight: 800; color: var(--ok); padding-top: 6px; }
+
+@media (max-width: 780px) {
+.hero-info { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+<header>
+<div class="nav-wrap">
+<div class="brand-row">
+<img src="assets/kelvin-logo.png" alt="Kelvin Mobile Logo" class="brand-logo" onerror="this.style.display='none'" />
+<div>
+<div class="brand-title">Kelvin Mobile</div>
+<div class="brand-sub">Yangon • Sule Area</div>
+</div>
+</div>
+<a class="btn-link" href="tel:09972160638">Call 09 972 160 638</a>
+</div>
+</header>
+
+<main>
+<div class="banner-card">
+<img src="assets/kelvin-banner.png" alt="Kelvin Mobile Banner" onerror="this.parentElement.style.display='none'" />
+</div>
+
+<section class="hero-info">
+<div>
+<h1>iPhone Second Hand Inventory</h1>
+<p>Buy • Sell • Trade — 3uTools စစ်ဆေးပြီးသား iPhone စာရင်းများကို ကြည့်ရှုစုံစမ်းနိုင်ပါသည်။</p>
+</div>
+<div class="hero-box">
+<div><strong>Shop:</strong> Kelvin Mobile</div>
+<div><strong>Location:</strong> Sule Area, Yangon</div>
+<div><strong>Phone:</strong> 09 972 160 638</div>
+<div><strong>Stock:</strong> <span id="stockSummary">0 available</span></div>
+</div>
+</section>
+
+<section class="toolbar">
+<div class="toolbar-top">
+<div class="filters">
+<button type="button" class="filter-btn active" data-filter="All">All</button>
+<button type="button" class="filter-btn" data-filter="Available">Available</button>
+<button type="button" class="filter-btn" data-filter="Sold">Sold</button>
+</div>
+<input type="search" id="searchInput" placeholder="Model / Region ရှာရန်..." />
+</div>
+
+<div class="quick-models" id="quickModelBar">
+<button type="button" class="model-btn active" data-model="">All Models</button>
+<button type="button" class="model-btn" data-model="iPhone 13">iPhone 13</button>
+<button type="button" class="model-btn" data-model="iPhone 14 Pro">iPhone 14 Pro</button>
+<button type="button" class="model-btn" data-model="iPhone 15 Pro Max">iPhone 15 Pro Max</button>
+<button type="button" class="model-btn" data-model="iPhone 16 Pro Max">iPhone 16 Pro Max</button>
+<button type="button" class="model-btn" data-model="iPhone 17 Pro Max">iPhone 17 Pro Max</button>
+</div>
+</section>
+
+<section class="grid" id="inventoryGrid"></section>
+</main>
+
+<script>
+const STORAGE_KEY = "kelvin_mobile_inventory_v1";
+
+function makePhoneSvg(label, accent = "#1d4ed8") {
+const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400">
+<rect width="600" height="400" fill="#eef2ff"/>
+<rect x="215" y="34" width="170" height="332" rx="28" fill="#0f172a"/>
+<rect x="227" y="48" width="146" height="304" rx="20" fill="${accent}"/>
+<rect x="272" y="58" width="56" height="14" rx="7" fill="#0f172a"/>
+<text x="300" y="216" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="18" font-weight="700">${label}</text>
+</svg>`;
+return "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(svg);
+}
+
+function formatPrice(val) {
+const raw = String(val ?? "").trim();
+if (!raw) return "—";
+if (/mmk/i.test(raw)) return raw;
+const digitsOnly = raw.replace(/[^\d.]/g, "");
+if (!digitsOnly) return raw;
+const num = Number(digitsOnly);
+if (Number.isNaN(num)) return `${raw} MMK`;
+return `${num.toLocaleString("en-US")} MMK`;
+}
+
+const defaultDevices = [
+{ id: "m-x", model: "iPhone X", storage: "64GB", battery: 82, region: "LL/A", price: 380000, status: "Available", image: "" },
+{ id: "m-13m", model: "iPhone 13 mini", storage: "128GB", battery: 88, region: "J/A", price: 980000, status: "Available", image: "" },
+{ id: "m-15pm", model: "iPhone 15 Pro Max", storage: "256GB", battery: 94, region: "LL/A", price: 3450000, status: "Available", image: "" }
+];
+
+let devices = [...defaultDevices];
+let activeFilter = "All";
+let activeQuickModel = "";
+
+const grid = document.getElementById("inventoryGrid");
+const stockSummary = document.getElementById("stockSummary");
+const searchInput = document.getElementById("searchInput");
+
+function escapeHtml(str) {
+return String(str).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+}
+
+function getDeviceImage(d) {
+if (d.image && d.image.trim()) return d.image.trim();
+return makePhoneSvg(escapeHtml(d.model), d.status === "Sold" ? "#64748b" : "#1d4ed8");
+}
+
+function render() {
+const q = searchInput.value.trim().toLowerCase();
+const quick = activeQuickModel.toLowerCase();
+
+const filtered = devices.filter((d) => {
+const okFilter = activeFilter === "All" || d.status === activeFilter;
+const okQuick = !quick || String(d.model).toLowerCase().includes(quick) || String(d.region).toLowerCase().includes(quick);
+const okSearch = !q || String(d.model).toLowerCase().includes(q) || String(d.region).toLowerCase().includes(q) || String(d.storage).toLowerCase().includes(q);
+return okFilter && okQuick && okSearch;
+});
+
+const avail = devices.filter((d) => d.status === "Available").length;
+stockSummary.textContent = `${avail} available / ${devices.length} total`;
+
+if (!filtered.length) {
+grid.innerHTML = `<p>စာရင်းမတွေ့ပါ။</p>`;
+return;
+}
+
+grid.innerHTML = filtered.map((d) => {
+const fallbackSvg = makePhoneSvg(escapeHtml(d.model), "#1d4ed8");
+return `
+<article class="card">
+<img class="phone-thumb" src="${escapeHtml(getDeviceImage(d))}" alt="${escapeHtml(d.model)}" onerror="this.src='${fallbackSvg}'" />
+<div class="card-body">
+<span class="badge ${d.status === "Sold" ? "sold" : ""}">${escapeHtml(d.status)}</span>
+<h3>${escapeHtml(d.model)}</h3>
+<div class="meta">
+<div>Storage: <strong>${escapeHtml(d.storage)}</strong></div>
+<div>Battery: <strong>${escapeHtml(d.battery)}%</strong></div>
+<div>Region: ${escapeHtml(d.region)}</div>
+</div>
+<div class="price">${escapeHtml(formatPrice(d.price))}</div>
+</div>
+</article>
+`;
+}).join("");
+}
+
+async function loadData() {
+try {
+const res = await fetch("./devices.json", { cache: "no-store" });
+if (res.ok) {
+const json = await res.json();
+if (Array.isArray(json) && json.length) {
+devices = json;
+render();
+return;
+}
+}
+} catch {}
+
+try {
+const raw = localStorage.getItem(STORAGE_KEY);
+if (raw) {
+const parsed = JSON.parse(raw);
+if (Array.isArray(parsed) && parsed.length) devices = parsed;
+}
+} catch {}
+render();
+}
+
+document.querySelectorAll(".filter-btn").forEach((b) => b.addEventListener("click", () => {
+document.querySelectorAll(".filter-btn").forEach((x) => x.classList.remove("active"));
+b.classList.add("active");
+activeFilter = b.dataset.filter;
+render();
+}));
+
+document.querySelectorAll(".model-btn").forEach((b) => b.addEventListener("click", () => {
+document.querySelectorAll(".model-btn").forEach((x) => x.classList.remove("active"));
+b.classList.add("active");
+activeQuickModel = b.dataset.model;
+render();
+}));
+
+searchInput.addEventListener("input", render);
+loadData();
+</script>
+</body>
+</html>
+
