@@ -7,7 +7,7 @@
     "region": "LL/A",
     "price": "4,500,000 MMK",
     "status": "Available",
-    "image": ""
+    "image": "assets/17pro.png"
   },
   {
     "id": "dev-1797681408047",
@@ -17,7 +17,7 @@
     "region": "CH/A",
     "price": "450,000 MMK",
     "status": "Available",
-    "image": ""
+    "image": "asssets/x.png"
   },
   {
     "id": "dev-1",
@@ -27,7 +27,7 @@
     "region": "ZP/A",
     "price": "980,000 MMK",
     "status": "Available",
-    "image": ""
+    "image": "assets/13mini.png"
   },
   {
     "id": "dev-2",
@@ -37,6 +37,6 @@
     "region": "CH/A",
     "price": "3,450,000 MMK",
     "status": "Available",
-    "image": ""
+    "image": "assets/15pm.png"
   }
 ]
